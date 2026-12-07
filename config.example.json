@@ -1,0 +1,1 @@
+{"_说明":"参考配置。界面里填写即可；Key 只在本次运行内存中使用，不落盘。留空走免费路径。","api_base":"https://api.deepseek.com/v1","api_key":"","api_model":"deepseek-chat","bgm_path":"","materials_dir":"","pexels_key":"","segment_seconds":3,"use_tts":true,"voice":"zh-CN-XiaoxiaoNeural"}

@@ -1,0 +1,6 @@
+outputs/
+materials/*
+!materials/.gitkeep
+__pycache__/
+*.pyc
+config.json
